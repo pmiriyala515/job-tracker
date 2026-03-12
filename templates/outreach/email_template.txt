@@ -1,0 +1,23 @@
+Subject: DevOps Engineer Resume – Open to Opportunities
+
+Hi <Name>,
+
+I hope you're doing well! I'm currently exploring new opportunities in DevOps/Platform Engineering and wanted to reach out to see if you might know of any openings or could share my resume with your network.
+
+I have 14+ years of experience in DevOps, cloud infrastructure, and automation, with recent focus on:
+
+AWS cloud architecture and Infrastructure as Code (CDK, CloudFormation, Terraform)
+GitLab CI/CD platform design and automation
+Kubernetes, Docker, and containerized deployments
+Multi-region disaster recovery and security automation
+I'm particularly interested in senior-level DevOps, Platform Engineering, or SRE roles where I can contribute to building scalable infrastructure and improving deployment automation.
+
+I've attached my resume for your reference. If you know of any teams looking for someone with my background, I'd really appreciate an introduction or referral.
+
+Thanks so much for your help, and please let me know if there's anything I can do to return the favor!
+
+Best regards,
+Prasanth Miriyala
+904-434-2894
+pmiriyala515@gmail.com
+LinkedIn

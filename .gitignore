@@ -1,0 +1,64 @@
+# Sensitive data - DOCX files contain personal info
+*.docx
+*.pdf
+applications/*/Prasanth_Miriyala_*.docx
+applications/*/Prasanth_Miriyala_*.pdf
+
+# CSV tracker (will be replaced by database)
+tracker/applications.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Node (for portal)
+node_modules/
+.next/
+dist/
+build/
+.cache/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# Logs
+*.log
+logs/
+*_log_*.log
+
+# Environment variables
+.env
+.env.local
+
+# Keep directory structure
+!applications/.gitkeep
+!database/.gitkeep
+!portal/.gitkeep
+
+# Ignore all application folder contents (contain PII)
+applications/*
+!applications/.gitkeep
